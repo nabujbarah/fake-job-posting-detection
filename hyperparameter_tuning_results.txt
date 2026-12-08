@@ -1,0 +1,25 @@
+Hyperparameter Tuning Results
+-----------------------------
+Best Parameters: {'classifier__C': 10, 'tfidf__max_features': 7000, 'tfidf__ngram_range': (1, 2)}
+Best Cross-Validation F1 Score: 0.7861
+
+Optimized Model Evaluation Results
+----------------------------------
+Accuracy: 0.9818
+Precision: 0.7872
+Recall: 0.8555
+F1 Score: 0.8199
+
+Optimized Confusion Matrix:
+[[3363   40]
+ [  25  148]]
+
+Optimized Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99      3403
+           1       0.79      0.86      0.82       173
+
+    accuracy                           0.98      3576
+   macro avg       0.89      0.92      0.91      3576
+weighted avg       0.98      0.98      0.98      3576
